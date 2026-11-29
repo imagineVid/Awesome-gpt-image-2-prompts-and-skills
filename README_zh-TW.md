@@ -101,7 +101,7 @@
 |--------|-------|
 | 提示詞總數 | **95** |
 | 精选 | **12** |
-| 最後更新 | **2026年11月29日 星期日 中午12:55:05 [UTC]** |
+| 最後更新 | **2026年11月29日 星期日 晚上10:26:52 [UTC]** |
 
 </div>
 
@@ -4972,6 +4972,6 @@ A source-backed image prompt for structured visual communication, readable text,
 **[提交提示词](https://github.com/imaginevid-ai/Awesome-gpt-image-2-prompts-and-skills/issues/new?template=submit-prompt.yml)** •
 **[为仓库点 Star](https://github.com/imaginevid-ai/Awesome-gpt-image-2-prompts-and-skills)**
 
-<sub>本 README 自動生成。最後更新： 2026-11-29T12:55:05.355Z</sub>
+<sub>本 README 自動生成。最後更新： 2026-11-29T22:26:52.724Z</sub>
 
 </div>
