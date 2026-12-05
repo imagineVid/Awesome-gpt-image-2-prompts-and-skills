@@ -101,7 +101,7 @@ Replace the arguments to reuse the prompt as a compact creative skill.
 |--------|-------|
 | Jumlah Prompt | **95** |
 | Pilihan | **12** |
-| Kemas Kini Terakhir | **Jumaat, 4 Disember 2026 pada 8:15:21 PTG UTC** |
+| Kemas Kini Terakhir | **Sabtu, 5 Disember 2026 pada 5:53:05 PG UTC** |
 
 </div>
 
@@ -4972,6 +4972,6 @@ Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 **[Hantar Prompt](https://github.com/imaginevid-ai/Awesome-gpt-image-2-prompts-and-skills/issues/new?template=submit-prompt.yml)** •
 **[Star repo ini](https://github.com/imaginevid-ai/Awesome-gpt-image-2-prompts-and-skills)**
 
-<sub>This README is automatically generated. Last updated: 2026-12-04T20:15:21.528Z</sub>
+<sub>This README is automatically generated. Last updated: 2026-12-05T05:53:05.047Z</sub>
 
 </div>
