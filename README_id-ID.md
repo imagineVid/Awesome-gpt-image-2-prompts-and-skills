@@ -101,7 +101,7 @@ Replace the arguments to reuse the prompt as a compact creative skill.
 |--------|-------|
 | Total Prompt | **95** |
 | Unggulan | **12** |
-| Terakhir Diperbarui | **Selasa, 08 Desember 2026 pukul 23.02.05 UTC** |
+| Terakhir Diperbarui | **Rabu, 09 Desember 2026 pukul 09.27.24 UTC** |
 
 </div>
 
@@ -4972,6 +4972,6 @@ Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 **[Kirim Prompt](https://github.com/imaginevid-ai/Awesome-gpt-image-2-prompts-and-skills/issues/new?template=submit-prompt.yml)** •
 **[Beri Star repo ini](https://github.com/imaginevid-ai/Awesome-gpt-image-2-prompts-and-skills)**
 
-<sub>README ini dibuat otomatis. Terakhir diperbarui: 2026-12-08T23:02:05.359Z</sub>
+<sub>README ini dibuat otomatis. Terakhir diperbarui: 2026-12-09T09:27:24.183Z</sub>
 
 </div>
