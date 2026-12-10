@@ -101,7 +101,7 @@ Replace the arguments to reuse the prompt as a compact creative skill.
 |--------|-------|
 | एकूण prompts | **95** |
 | निवडक | **12** |
-| शेवटचे अद्यतन | **बुधवार, ९ डिसेंबर, २०२६ रोजी ९:२७:२४ AM UTC** |
+| शेवटचे अद्यतन | **गुरुवार, १० डिसेंबर, २०२६ रोजी २:२०:०१ AM UTC** |
 
 </div>
 
@@ -4972,6 +4972,6 @@ Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 **[Prompt सबमिट करा](https://github.com/imaginevid-ai/Awesome-gpt-image-2-prompts-and-skills/issues/new?template=submit-prompt.yml)** •
 **[या repo ला Star द्या](https://github.com/imaginevid-ai/Awesome-gpt-image-2-prompts-and-skills)**
 
-<sub>This README is automatically generated. Last updated: 2026-12-09T09:27:24.410Z</sub>
+<sub>This README is automatically generated. Last updated: 2026-12-10T02:20:01.904Z</sub>
 
 </div>
