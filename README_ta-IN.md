@@ -101,7 +101,7 @@ Replace the arguments to reuse the prompt as a compact creative skill.
 |--------|-------|
 | மொத்த prompts | **95** |
 | சிறப்பு | **12** |
-| கடைசியாக புதுப்பிக்கப்பட்டது | **வெள்ளி, 11 டிசம்பர், 2026 அன்று 9:57:55 AM UTC** |
+| கடைசியாக புதுப்பிக்கப்பட்டது | **சனி, 12 டிசம்பர், 2026 அன்று 5:01:24 AM UTC** |
 
 </div>
 
@@ -4972,6 +4972,6 @@ Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 **[Prompt சமர்ப்பிக்கவும்](https://github.com/imaginevid-ai/Awesome-gpt-image-2-prompts-and-skills/issues/new?template=submit-prompt.yml)** •
 **[இந்த repo-க்கு Star கொடுங்கள்](https://github.com/imaginevid-ai/Awesome-gpt-image-2-prompts-and-skills)**
 
-<sub>This README is automatically generated. Last updated: 2026-12-11T09:57:55.449Z</sub>
+<sub>This README is automatically generated. Last updated: 2026-12-12T05:01:24.177Z</sub>
 
 </div>
