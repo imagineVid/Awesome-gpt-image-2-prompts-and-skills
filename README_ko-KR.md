@@ -101,7 +101,7 @@ Project links stay inside this repository; model capability sources point to off
 |--------|-------|
 | 총 프롬프트 | **95** |
 | 추천 | **12** |
-| 마지막 업데이트 | **2026년 12월 17일 목요일 오후 2시 50분 33초 UTC** |
+| 마지막 업데이트 | **2026년 12월 17일 목요일 오후 8시 15분 39초 UTC** |
 
 </div>
 
@@ -4972,6 +4972,6 @@ GitHub Issues를 통한 고품질 프롬프트 제출을 환영합니다.
 **[프롬프트 제출](https://github.com/imaginevid-ai/Awesome-gpt-image-2-prompts-and-skills/issues/new?template=submit-prompt.yml)** •
 **[저장소에 Star](https://github.com/imaginevid-ai/Awesome-gpt-image-2-prompts-and-skills)**
 
-<sub>이 README는 자동 생성되었습니다. 마지막 업데이트: 2026-12-17T14:50:33.798Z</sub>
+<sub>이 README는 자동 생성되었습니다. 마지막 업데이트: 2026-12-17T20:15:39.385Z</sub>
 
 </div>
