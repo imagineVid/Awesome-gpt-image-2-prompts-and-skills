@@ -101,7 +101,7 @@ A cinematic poster for "{argument name="product" default="a glass AI camera"}" w
 |--------|-------|
 | إجمالي التعليمات | **95** |
 | مميز | **12** |
-| آخر تحديث | **السبت، ١٩ ديسمبر ٢٠٢٦ في ٤:٢٨:٤٥ م UTC** |
+| آخر تحديث | **السبت، ١٩ ديسمبر ٢٠٢٦ في ١٠:٤٤:٤٧ م UTC** |
 
 </div>
 
@@ -4972,6 +4972,6 @@ Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 **[إرسال تعليمة](https://github.com/imaginevid-ai/Awesome-gpt-image-2-prompts-and-skills/issues/new?template=submit-prompt.yml)** •
 **[ضع نجمة للمستودع](https://github.com/imaginevid-ai/Awesome-gpt-image-2-prompts-and-skills)**
 
-<sub>تم توليد README هذا تلقائيا. آخر تحديث: 2026-12-19T16:28:45.971Z</sub>
+<sub>تم توليد README هذا تلقائيا. آخر تحديث: 2026-12-19T22:44:47.770Z</sub>
 
 </div>
