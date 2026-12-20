@@ -101,7 +101,7 @@ Consulta fonti ed esempi raccolti in questo repository.
 |--------|-------|
 | Prompt totali | **95** |
 | In evidenza | **12** |
-| Ultimo aggiornamento | **domenica 20 dicembre 2026 alle ore 09:53:44 UTC** |
+| Ultimo aggiornamento | **domenica 20 dicembre 2026 alle ore 16:46:10 UTC** |
 
 </div>
 
@@ -4972,6 +4972,6 @@ Come contribuire
 **[Submit a Prompt](https://github.com/imaginevid-ai/Awesome-gpt-image-2-prompts-and-skills/issues/new?template=submit-prompt.yml)** •
 **[Storico star](https://github.com/imaginevid-ai/Awesome-gpt-image-2-prompts-and-skills)**
 
-<sub>Ultimo aggiornamento: 2026-12-20T09:53:44.620Z</sub>
+<sub>Ultimo aggiornamento: 2026-12-20T16:46:10.079Z</sub>
 
 </div>
