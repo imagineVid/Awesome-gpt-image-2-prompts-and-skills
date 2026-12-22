@@ -101,7 +101,7 @@ Replace the arguments to reuse the prompt as a compact creative skill.
 |--------|-------|
 | Promptteja yhteensä | **95** |
 | Nosto | **12** |
-| Viimeksi päivitetty | **maanantai 21. joulukuuta 2026 klo 20.45.14 UTC** |
+| Viimeksi päivitetty | **tiistai 22. joulukuuta 2026 klo 5.26.04 UTC** |
 
 </div>
 
@@ -4972,6 +4972,6 @@ Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 **[Lähetä promptti](https://github.com/imaginevid-ai/Awesome-gpt-image-2-prompts-and-skills/issues/new?template=submit-prompt.yml)** •
 **[Anna repolle Star](https://github.com/imaginevid-ai/Awesome-gpt-image-2-prompts-and-skills)**
 
-<sub>This README is automatically generated. Last updated: 2026-12-21T20:45:14.016Z</sub>
+<sub>This README is automatically generated. Last updated: 2026-12-22T05:26:04.858Z</sub>
 
 </div>
