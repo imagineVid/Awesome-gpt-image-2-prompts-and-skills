@@ -101,7 +101,7 @@ Replace the arguments to reuse the prompt as a compact creative skill.
 |--------|-------|
 | Total prompturi | **95** |
 | Recomandat | **12** |
-| Ultima actualizare | **sâmbătă, 26 decembrie 2026 la 04:29:03 UTC** |
+| Ultima actualizare | **sâmbătă, 26 decembrie 2026 la 14:39:05 UTC** |
 
 </div>
 
@@ -4972,6 +4972,6 @@ Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 **[Trimite un prompt](https://github.com/imaginevid-ai/Awesome-gpt-image-2-prompts-and-skills/issues/new?template=submit-prompt.yml)** •
 **[Dă Star acestui repo](https://github.com/imaginevid-ai/Awesome-gpt-image-2-prompts-and-skills)**
 
-<sub>This README is automatically generated. Last updated: 2026-12-26T04:29:03.224Z</sub>
+<sub>This README is automatically generated. Last updated: 2026-12-26T14:39:05.568Z</sub>
 
 </div>
