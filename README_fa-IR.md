@@ -101,7 +101,7 @@ Replace the arguments to reuse the prompt as a compact creative skill.
 |--------|-------|
 | کل پرامپت‌ها | **95** |
 | برگزیده | **12** |
-| آخرین به‌روزرسانی | **۱۴۰۵ دی ۷, دوشنبه ساعت ۱۸:۲۹:۵۴ (UTC)** |
+| آخرین به‌روزرسانی | **۱۴۰۵ دی ۸, سه‌شنبه ساعت ۲:۴۴:۴۲ (UTC)** |
 
 </div>
 
@@ -4972,6 +4972,6 @@ Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 **[ارسال پرامپت](https://github.com/imaginevid-ai/Awesome-gpt-image-2-prompts-and-skills/issues/new?template=submit-prompt.yml)** •
 **[به این مخزن Star بدهید](https://github.com/imaginevid-ai/Awesome-gpt-image-2-prompts-and-skills)**
 
-<sub>This README is automatically generated. Last updated: 2026-12-28T18:29:54.298Z</sub>
+<sub>This README is automatically generated. Last updated: 2026-12-29T02:44:42.783Z</sub>
 
 </div>
