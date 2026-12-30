@@ -101,7 +101,7 @@ GPT Image 2 Library workflows देखें, जो prompt craft को produc
 |--------|-------|
 | कुल prompts | **95** |
 | Featured | **12** |
-| अंतिम अपडेट | **मंगलवार, 29 दिसंबर 2026 को 7:47:29 pm UTC बजे** |
+| अंतिम अपडेट | **बुधवार, 30 दिसंबर 2026 को 1:10:44 am UTC बजे** |
 
 </div>
 
@@ -4972,6 +4972,6 @@ A source-backed image prompt for structured visual communication, readable text,
 **[Submit a Prompt](https://github.com/imaginevid-ai/Awesome-gpt-image-2-prompts-and-skills/issues/new?template=submit-prompt.yml)** •
 **[Star history](https://github.com/imaginevid-ai/Awesome-gpt-image-2-prompts-and-skills)**
 
-<sub>अंतिम अपडेट: 2026-12-29T19:47:29.098Z</sub>
+<sub>अंतिम अपडेट: 2026-12-30T01:10:44.047Z</sub>
 
 </div>
