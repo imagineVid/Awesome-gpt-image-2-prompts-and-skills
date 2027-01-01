@@ -101,7 +101,7 @@ Xem các nguồn và ví dụ trong kho này.
 |--------|-------|
 | Tổng số prompt | **95** |
 | Nổi bật | **12** |
-| Cập nhật lần cuối | **lúc 12:07:50 UTC Thứ Sáu, 1 tháng 1, 2027** |
+| Cập nhật lần cuối | **lúc 21:56:33 UTC Thứ Sáu, 1 tháng 1, 2027** |
 
 </div>
 
@@ -4972,6 +4972,6 @@ Cách đóng góp
 **[Submit a Prompt](https://github.com/imaginevid-ai/Awesome-gpt-image-2-prompts-and-skills/issues/new?template=submit-prompt.yml)** •
 **[Lịch sử star](https://github.com/imaginevid-ai/Awesome-gpt-image-2-prompts-and-skills)**
 
-<sub>Cập nhật lần cuối: 2027-01-01T12:07:50.339Z</sub>
+<sub>Cập nhật lần cuối: 2027-01-01T21:56:33.803Z</sub>
 
 </div>
