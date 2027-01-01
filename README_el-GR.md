@@ -101,7 +101,7 @@ Replace the arguments to reuse the prompt as a compact creative skill.
 |--------|-------|
 | Σύνολο prompts | **95** |
 | Επιλεγμένο | **12** |
-| Τελευταία ενημέρωση | **Παρασκευή 1 Ιανουαρίου 2027 στις 1:10:18 π.μ. UTC** |
+| Τελευταία ενημέρωση | **Παρασκευή 1 Ιανουαρίου 2027 στις 12:07:50 μ.μ. UTC** |
 
 </div>
 
@@ -4972,6 +4972,6 @@ Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 **[Υποβολή prompt](https://github.com/imaginevid-ai/Awesome-gpt-image-2-prompts-and-skills/issues/new?template=submit-prompt.yml)** •
 **[Κάντε Star στο repo](https://github.com/imaginevid-ai/Awesome-gpt-image-2-prompts-and-skills)**
 
-<sub>This README is automatically generated. Last updated: 2027-01-01T01:10:18.897Z</sub>
+<sub>This README is automatically generated. Last updated: 2027-01-01T12:07:50.536Z</sub>
 
 </div>

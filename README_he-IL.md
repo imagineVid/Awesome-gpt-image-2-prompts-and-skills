@@ -101,7 +101,7 @@ Replace the arguments to reuse the prompt as a compact creative skill.
 |--------|-------|
 | סך הפרומפטים | **95** |
 | נבחר | **12** |
-| עודכן לאחרונה | **יום שישי, 1 בינואר 2027 בשעה 1:10:18 UTC** |
+| עודכן לאחרונה | **יום שישי, 1 בינואר 2027 בשעה 12:07:50 UTC** |
 
 </div>
 
@@ -4972,6 +4972,6 @@ Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 **[שליחת פרומפט](https://github.com/imaginevid-ai/Awesome-gpt-image-2-prompts-and-skills/issues/new?template=submit-prompt.yml)** •
 **[תנו Star לריפו](https://github.com/imaginevid-ai/Awesome-gpt-image-2-prompts-and-skills)**
 
-<sub>This README is automatically generated. Last updated: 2027-01-01T01:10:18.946Z</sub>
+<sub>This README is automatically generated. Last updated: 2027-01-01T12:07:50.584Z</sub>
 
 </div>

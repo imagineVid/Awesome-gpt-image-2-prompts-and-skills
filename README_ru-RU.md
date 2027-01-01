@@ -101,7 +101,7 @@ Replace the arguments to reuse the prompt as a compact creative skill.
 |--------|-------|
 | Всего промптов | **95** |
 | Избранное | **12** |
-| Обновлено | **пятница, 1 января 2027 г. в 01:10:18 UTC** |
+| Обновлено | **пятница, 1 января 2027 г. в 12:07:50 UTC** |
 
 </div>
 
@@ -4972,6 +4972,6 @@ Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 **[Отправить промпт](https://github.com/imaginevid-ai/Awesome-gpt-image-2-prompts-and-skills/issues/new?template=submit-prompt.yml)** •
 **[Поставить Star](https://github.com/imaginevid-ai/Awesome-gpt-image-2-prompts-and-skills)**
 
-<sub>Этот README создан автоматически. Последнее обновление: 2027-01-01T01:10:18.839Z</sub>
+<sub>Этот README создан автоматически. Последнее обновление: 2027-01-01T12:07:50.476Z</sub>
 
 </div>
