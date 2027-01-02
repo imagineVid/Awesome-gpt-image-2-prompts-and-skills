@@ -101,7 +101,7 @@ Bu depodaki kaynak bağlantılarını ve örnekleri inceleyin.
 |--------|-------|
 | Toplam prompt | **95** |
 | Öne çıkan | **12** |
-| Son güncelleme | **2 Ocak 2027 Cumartesi 04:44:38 UTC** |
+| Son güncelleme | **2 Ocak 2027 Cumartesi 15:01:25 UTC** |
 
 </div>
 
@@ -4972,6 +4972,6 @@ Nasıl katkı verilir
 **[Submit a Prompt](https://github.com/imaginevid-ai/Awesome-gpt-image-2-prompts-and-skills/issues/new?template=submit-prompt.yml)** •
 **[Star geçmişi](https://github.com/imaginevid-ai/Awesome-gpt-image-2-prompts-and-skills)**
 
-<sub>Son güncelleme: 2027-01-02T04:44:38.403Z</sub>
+<sub>Son güncelleme: 2027-01-02T15:01:25.371Z</sub>
 
 </div>

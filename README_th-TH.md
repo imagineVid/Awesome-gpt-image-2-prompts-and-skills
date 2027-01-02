@@ -101,7 +101,7 @@ Project links stay inside this repository; model capability sources point to off
 |--------|-------|
 | จำนวน prompt ทั้งหมด | **95** |
 | แนะนำ | **12** |
-| อัปเดตล่าสุด | **วันเสาร์ที่ 2 มกราคม พ.ศ. 2570 เวลา 4 นาฬิกา 44 นาที 38 วินาที UTC** |
+| อัปเดตล่าสุด | **วันเสาร์ที่ 2 มกราคม พ.ศ. 2570 เวลา 15 นาฬิกา 01 นาที 25 วินาที UTC** |
 
 </div>
 
@@ -4972,6 +4972,6 @@ A source-backed image prompt for structured visual communication, readable text,
 **[Submit a Prompt](https://github.com/imaginevid-ai/Awesome-gpt-image-2-prompts-and-skills/issues/new?template=submit-prompt.yml)** •
 **[ประวัติ Star](https://github.com/imaginevid-ai/Awesome-gpt-image-2-prompts-and-skills)**
 
-<sub>อัปเดตล่าสุด: 2027-01-02T04:44:38.273Z</sub>
+<sub>อัปเดตล่าสุด: 2027-01-02T15:01:25.300Z</sub>
 
 </div>
